@@ -1,0 +1,116 @@
+{
+  "phase": "0",
+  "config": {
+    "datasets": [
+      "wine_quality",
+      "fico"
+    ],
+    "seeds": [
+      345,
+      346,
+      347,
+      348,
+      349
+    ],
+    "mapping_seeds": [
+      345
+    ],
+    "folds": [
+      0,
+      1,
+      2
+    ],
+    "directions": [
+      "random",
+      "pc1",
+      "boundary_normal"
+    ],
+    "families": [
+      "F0",
+      "F1",
+      "F2",
+      "F3",
+      "F4"
+    ],
+    "translation_tau": [
+      0.02,
+      0.05,
+      0.1,
+      0.2,
+      0.4
+    ],
+    "tilt_beta": [
+      0.1,
+      0.25,
+      0.5,
+      1.0,
+      2.0
+    ],
+    "gaussian_epsilon": [
+      0.0025,
+      0.01,
+      0.04,
+      0.16,
+      0.64
+    ],
+    "label_flip_q": [
+      0.05,
+      0.1,
+      0.2
+    ],
+    "kappas": [
+      0.25,
+      1,
+      4,
+      16,
+      64,
+      256
+    ],
+    "deltas": [
+      0.8,
+      0.9
+    ],
+    "k_by_delta": {
+      "0.8": 32,
+      "0.9": 64
+    },
+    "reference_count": 25,
+    "queries": 30,
+    "workers": 6,
+    "bootstrap_replicates": 2000,
+    "bootstrap_seed": 20261125,
+    "ot_cap": 2000,
+    "internal_train_fraction": 0.8,
+    "validation_seed": 42,
+    "model_epochs": 100,
+    "model_lr": 0.001,
+    "model_batch_size": 128,
+    "ft_steps": [
+      20,
+      100,
+      500,
+      2000
+    ],
+    "ft_lrs": [
+      0.001,
+      0.01,
+      0.1
+    ],
+    "commit": "f1e1b9892d3d0d055b117b88df7a2e32f296f7f2",
+    "prereg_sha256": "3ed2a0e9c6d1abf28d04f583919caf52f20c15b4f4a471e300f7e34e9e8e584e",
+    "sources": {
+      "stage2p5.py": "264875132a68a4ff09e1c6c38346269dd18a7388e5b8b669cd4e9e0dbdd6cc50",
+      "samplers_stage2.py": "34356d368f68d1f55c83cc43d4494dc25512a6397b927a7aa87b9c251ee4b526"
+    },
+    "data": {
+      "wine_quality": "b0a9e913e4d6bfa6d2c94038813c3845f0d21b055ab35cd5e27dd116c47cd5a3",
+      "fico": "e5a914f742ad7f8472c5417902ec06b321ebc5de1d68ec13f136d62c87a7fbf3"
+    },
+    "pot_version": "0.9.7.post1",
+    "smoke": false,
+    "config_hash": "dfdae31512c9ddbdef872e21d36b5d9bb7b173e9ac1407d332aa2def4d1dcaf1"
+  },
+  "jobs": 216,
+  "complete_worlds": 216,
+  "mapping_rows": 197
+}

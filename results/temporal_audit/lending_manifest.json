@@ -1,0 +1,15 @@
+{
+  "source": "https://www.kaggle.com/datasets/wordsforthewise/lending-club",
+  "file": "accepted_2007_to_2018Q4.csv",
+  "bytes": 1675133810,
+  "sha256": "3eae03c28fd9d2e8a076ebeb73507e8d4d0f44d90500decdb0936e0933d1f36a",
+  "rows": 2260701,
+  "missing": {
+    "last_pymnt_d": 2460,
+    "last_credit_pull_d": 105,
+    "issue_d": 33,
+    "loan_status": 33,
+    "term": 33
+  },
+  "script_sha256": "f02fa6126c4f6a7dca3dbfc5224ec6017e6e11fa7d6aecf350b59f0f7a6f4ad4"
+}

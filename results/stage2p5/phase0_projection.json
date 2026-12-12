@@ -1,0 +1,12 @@
+{
+  "phase": "0",
+  "smoke_elapsed_s": 2.3403603000001567,
+  "smoke_models": 5,
+  "worlds": 216,
+  "average_models_per_world": 26.27777777777778,
+  "workers": 6,
+  "projected_hours_at_6_workers": 0.1229989357666749,
+  "gate_hours": 18,
+  "config_hash": "dfdae31512c9ddbdef872e21d36b5d9bb7b173e9ac1407d332aa2def4d1dcaf1",
+  "prereg_sha256": "3ed2a0e9c6d1abf28d04f583919caf52f20c15b4f4a471e300f7e34e9e8e584e"
+}

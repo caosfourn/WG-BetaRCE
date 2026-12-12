@@ -1,0 +1,9 @@
+# Wine B1 first-look release · 2026-12-06
+
+Freeze before evaluation. The approved v3.1 design and A3 addendum govern this run. Seeds 410–419, three folds, 30 queries, 30 controls, 60 positive F1 worlds and 60 transfer worlds. F1 retains the original clipping intervals. F2 uses independent tilted resamples at beta .5 in both transitions, with paired row labels. F3 uses independent shifts at epsilon .16. Both transfer families estimate the history budget with the existing POT routine on at most 2000 rows per window. Results on transfer do not enter the primary claim.
+
+WassTrans Rule A selects κ=16 at both thresholds. Its two B0 leave-one-fold-out stability ratios are 1.151 and 1.192. WassFull has no qualifying primary point. Report the κ=1 local-width boundary choices for both samplers descriptively. Clean and attainable inflate Bootstrap share one pool. WassFull-const and WassMargin supplied no calibrated operating point. Keep both multiplicity slots for the Wine claim at the first look. An extension requires a separate review.
+
+## Budget
+
+Six workers. From Wine B0 checkpoint timestamps, estimated seconds/model are 4.349 for Bootstrap, 5.603 for references, 6.571 for WassTrans(16), 6.951 for WassTrans(1) and 4.740 for WassFull(1). Plan 100 Bootstrap plus 26 full fits per world, one extra generation fit for each of 30 boundary-normal worlds, and three 64-member ensembles for each of 120 positive/transfer worlds. This gives 10.53 h of fitting. The sum of B0 measured search times for the selected settings, scaled to 30 controls and 120 positive/transfer worlds, adds 0.26 h. With a planning allowance of 30% for I/O, scoring, POT and scheduling, total is 14.03 h against the separate Wine B1 gate of 18 h. Transfer search costs are extrapolated from F1. The allowance is an assumption. Approximately 42,000 checkpoints at 144 kB each require about 6.1 GB before filesystem and analysis overhead.

@@ -1,0 +1,61 @@
+{
+  "config": {
+    "datasets": [
+      "diabetes",
+      "fico"
+    ],
+    "families": [
+      "NN",
+      "LR"
+    ],
+    "seeds": [
+      345,
+      346,
+      347
+    ],
+    "folds": [
+      0,
+      1,
+      2
+    ],
+    "fold_seed": 345,
+    "k": 32,
+    "reference_count": 30,
+    "queries": 30,
+    "epsilon_multipliers": [
+      0.25,
+      1,
+      4,
+      16
+    ],
+    "ft_steps": [
+      1,
+      5,
+      20
+    ],
+    "workers": 6,
+    "subsamples": 5,
+    "subsample_cap": 2000,
+    "bootstrap_replicates": 2000,
+    "bootstrap_seed": 20261122,
+    "commit": "f1e1b9892d3d0d055b117b88df7a2e32f296f7f2",
+    "sources": {
+      "stage2.py": "ad2d80e2465bed431079850f9864d3c6a7364538d83d3187b98f9c6287f54213",
+      "samplers_stage2.py": "34356d368f68d1f55c83cc43d4494dc25512a6397b927a7aa87b9c251ee4b526"
+    },
+    "data": {
+      "diabetes": "d765aa828a47e8d3ba2f4de925891be77803fd0e9568d7c213cdf10c8e83d0b2",
+      "fico": "e5a914f742ad7f8472c5417902ec06b321ebc5de1d68ec13f136d62c87a7fbf3"
+    },
+    "pot_version": "0.9.7.post1",
+    "smoke": false,
+    "config_hash": "07c0f158c575c380fd0ee5c77f9121dc05ac32089c5cb1a6da934fec1f7b0b5a"
+  },
+  "sources": {
+    "analyze_stage2.py": "e6a68de3e822be708a27166205403931673e8dd2268309ca5ee553662279ab65",
+    "validate_stage2.py": "809661747b52560552c4070303b0002286cfd902dd5afca129c1ee4b2c926ade",
+    "diagnose_stage2.py": "7c040a4e91c542bc5163588ccfab40e499d57537a55580b900d919c6e1acfa8c",
+    "test_stage2.py": "44c7882dd0991c84fdf426634fb532911b8f92bfb5865bc3793e81f73d1687ea",
+    "run_stage2.py": "efd666134523f2c6443792cfd0bed72e7d972bf5ab7d4a2585cfde516a14de1e"
+  }
+}

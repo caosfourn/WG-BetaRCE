@@ -1,0 +1,1 @@
+$root=(Split-Path $PSScriptRoot -Parent); Start-Process powershell.exe -ArgumentList @('-NoProfile','-ExecutionPolicy','Bypass','-File',"$root\work\run_backfill_missing_references_corrected.ps1") -WindowStyle Hidden

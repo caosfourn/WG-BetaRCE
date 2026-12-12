@@ -1,0 +1,1025 @@
+issue_d,loan_status,term,count
+,,,33
+Apr-2008,Charged Off,36 months,27
+Apr-2008,Does not meet the credit policy. Status:Charged Off,36 months,36
+Apr-2008,Does not meet the credit policy. Status:Fully Paid,36 months,68
+Apr-2008,Fully Paid,36 months,128
+Apr-2009,Charged Off,36 months,40
+Apr-2009,Does not meet the credit policy. Status:Charged Off,36 months,9
+Apr-2009,Does not meet the credit policy. Status:Fully Paid,36 months,34
+Apr-2009,Fully Paid,36 months,250
+Apr-2010,Charged Off,36 months,82
+Apr-2010,Does not meet the credit policy. Status:Charged Off,36 months,19
+Apr-2010,Does not meet the credit policy. Status:Fully Paid,36 months,66
+Apr-2010,Fully Paid,36 months,745
+Apr-2011,Charged Off,36 months,90
+Apr-2011,Charged Off,60 months,132
+Apr-2011,Fully Paid,36 months,857
+Apr-2011,Fully Paid,60 months,484
+Apr-2012,Charged Off,36 months,344
+Apr-2012,Charged Off,60 months,152
+Apr-2012,Fully Paid,36 months,2336
+Apr-2012,Fully Paid,60 months,398
+Apr-2013,Charged Off,36 months,916
+Apr-2013,Charged Off,60 months,588
+Apr-2013,Fully Paid,36 months,6322
+Apr-2013,Fully Paid,60 months,1593
+Apr-2014,Charged Off,36 months,1782
+Apr-2014,Charged Off,60 months,1538
+Apr-2014,Current,60 months,852
+Apr-2014,Fully Paid,36 months,11483
+Apr-2014,Fully Paid,60 months,3369
+Apr-2014,In Grace Period,60 months,20
+Apr-2014,Late (16-30 days),60 months,3
+Apr-2014,Late (31-120 days),60 months,24
+Apr-2015,Charged Off,36 months,3670
+Apr-2015,Charged Off,60 months,2839
+Apr-2015,Current,60 months,3487
+Apr-2015,Fully Paid,36 months,19949
+Apr-2015,Fully Paid,60 months,5327
+Apr-2015,In Grace Period,60 months,36
+Apr-2015,Late (16-30 days),60 months,24
+Apr-2015,Late (31-120 days),60 months,95
+Apr-2016,Charged Off,36 months,4418
+Apr-2016,Charged Off,60 months,1755
+Apr-2016,Current,36 months,8312
+Apr-2016,Current,60 months,3474
+Apr-2016,Default,36 months,1
+Apr-2016,Fully Paid,36 months,15033
+Apr-2016,Fully Paid,60 months,2898
+Apr-2016,In Grace Period,36 months,89
+Apr-2016,In Grace Period,60 months,52
+Apr-2016,Late (16-30 days),36 months,48
+Apr-2016,Late (16-30 days),60 months,22
+Apr-2016,Late (31-120 days),36 months,205
+Apr-2016,Late (31-120 days),60 months,125
+Apr-2017,Charged Off,36 months,2111
+Apr-2017,Charged Off,60 months,1007
+Apr-2017,Current,36 months,11279
+Apr-2017,Current,60 months,4517
+Apr-2017,Default,60 months,1
+Apr-2017,Fully Paid,36 months,7958
+Apr-2017,Fully Paid,60 months,2027
+Apr-2017,In Grace Period,36 months,148
+Apr-2017,In Grace Period,60 months,67
+Apr-2017,Late (16-30 days),36 months,58
+Apr-2017,Late (16-30 days),60 months,38
+Apr-2017,Late (31-120 days),36 months,310
+Apr-2017,Late (31-120 days),60 months,162
+Apr-2018,Charged Off,36 months,847
+Apr-2018,Charged Off,60 months,515
+Apr-2018,Current,36 months,24055
+Apr-2018,Current,60 months,10578
+Apr-2018,Fully Paid,36 months,4226
+Apr-2018,Fully Paid,60 months,1336
+Apr-2018,In Grace Period,36 months,212
+Apr-2018,In Grace Period,60 months,144
+Apr-2018,Late (16-30 days),36 months,94
+Apr-2018,Late (16-30 days),60 months,53
+Apr-2018,Late (31-120 days),36 months,538
+Apr-2018,Late (31-120 days),60 months,330
+Aug-2007,Charged Off,36 months,7
+Aug-2007,Does not meet the credit policy. Status:Charged Off,36 months,13
+Aug-2007,Does not meet the credit policy. Status:Fully Paid,36 months,28
+Aug-2007,Fully Paid,36 months,26
+Aug-2008,Charged Off,36 months,6
+Aug-2008,Does not meet the credit policy. Status:Charged Off,36 months,6
+Aug-2008,Does not meet the credit policy. Status:Fully Paid,36 months,23
+Aug-2008,Fully Paid,36 months,65
+Aug-2009,Charged Off,36 months,40
+Aug-2009,Does not meet the credit policy. Status:Charged Off,36 months,10
+Aug-2009,Does not meet the credit policy. Status:Fully Paid,36 months,28
+Aug-2009,Fully Paid,36 months,368
+Aug-2010,Charged Off,36 months,62
+Aug-2010,Charged Off,60 months,86
+Aug-2010,Does not meet the credit policy. Status:Charged Off,36 months,11
+Aug-2010,Does not meet the credit policy. Status:Charged Off,60 months,13
+Aug-2010,Does not meet the credit policy. Status:Fully Paid,36 months,36
+Aug-2010,Does not meet the credit policy. Status:Fully Paid,60 months,37
+Aug-2010,Fully Paid,36 months,607
+Aug-2010,Fully Paid,60 months,323
+Aug-2011,Charged Off,36 months,141
+Aug-2011,Charged Off,60 months,130
+Aug-2011,Fully Paid,36 months,1154
+Aug-2011,Fully Paid,60 months,509
+Aug-2012,Charged Off,36 months,627
+Aug-2012,Charged Off,60 months,257
+Aug-2012,Fully Paid,36 months,3834
+Aug-2012,Fully Paid,60 months,701
+Aug-2013,Charged Off,36 months,1109
+Aug-2013,Charged Off,60 months,832
+Aug-2013,Fully Paid,36 months,8072
+Aug-2013,Fully Paid,60 months,2661
+Aug-2014,Charged Off,36 months,1791
+Aug-2014,Charged Off,60 months,1545
+Aug-2014,Current,60 months,1023
+Aug-2014,Default,60 months,1
+Aug-2014,Fully Paid,36 months,11492
+Aug-2014,Fully Paid,60 months,2902
+Aug-2014,In Grace Period,60 months,22
+Aug-2014,Late (16-30 days),60 months,10
+Aug-2014,Late (31-120 days),60 months,28
+Aug-2015,Charged Off,36 months,3410
+Aug-2015,Charged Off,60 months,2929
+Aug-2015,Current,60 months,3987
+Aug-2015,Fully Paid,36 months,20528
+Aug-2015,Fully Paid,60 months,4834
+Aug-2015,In Grace Period,60 months,59
+Aug-2015,Late (16-30 days),60 months,27
+Aug-2015,Late (31-120 days),36 months,1
+Aug-2015,Late (31-120 days),60 months,111
+Aug-2016,Charged Off,36 months,4003
+Aug-2016,Charged Off,60 months,1819
+Aug-2016,Current,36 months,9366
+Aug-2016,Current,60 months,3945
+Aug-2016,Fully Paid,36 months,13351
+Aug-2016,Fully Paid,60 months,3085
+Aug-2016,In Grace Period,36 months,107
+Aug-2016,In Grace Period,60 months,56
+Aug-2016,Late (16-30 days),36 months,61
+Aug-2016,Late (16-30 days),60 months,36
+Aug-2016,Late (31-120 days),36 months,293
+Aug-2016,Late (31-120 days),60 months,158
+Aug-2017,Charged Off,36 months,2432
+Aug-2017,Charged Off,60 months,1114
+Aug-2017,Current,36 months,19624
+Aug-2017,Current,60 months,7160
+Aug-2017,Default,36 months,1
+Aug-2017,Fully Paid,36 months,9658
+Aug-2017,Fully Paid,60 months,2284
+Aug-2017,In Grace Period,36 months,234
+Aug-2017,In Grace Period,60 months,88
+Aug-2017,Late (16-30 days),36 months,99
+Aug-2017,Late (16-30 days),60 months,61
+Aug-2017,Late (31-120 days),36 months,547
+Aug-2017,Late (31-120 days),60 months,271
+Aug-2018,Charged Off,36 months,205
+Aug-2018,Charged Off,60 months,110
+Aug-2018,Current,36 months,29098
+Aug-2018,Current,60 months,12450
+Aug-2018,Fully Paid,36 months,2415
+Aug-2018,Fully Paid,60 months,839
+Aug-2018,In Grace Period,36 months,157
+Aug-2018,In Grace Period,60 months,82
+Aug-2018,Late (16-30 days),36 months,88
+Aug-2018,Late (16-30 days),60 months,44
+Aug-2018,Late (31-120 days),36 months,366
+Aug-2018,Late (31-120 days),60 months,225
+Dec-2007,Charged Off,36 months,18
+Dec-2007,Does not meet the credit policy. Status:Charged Off,36 months,29
+Dec-2007,Does not meet the credit policy. Status:Fully Paid,36 months,58
+Dec-2007,Fully Paid,36 months,67
+Dec-2008,Charged Off,36 months,33
+Dec-2008,Does not meet the credit policy. Status:Charged Off,36 months,7
+Dec-2008,Does not meet the credit policy. Status:Fully Paid,36 months,23
+Dec-2008,Fully Paid,36 months,190
+Dec-2009,Charged Off,36 months,62
+Dec-2009,Does not meet the credit policy. Status:Charged Off,36 months,9
+Dec-2009,Does not meet the credit policy. Status:Fully Paid,36 months,51
+Dec-2009,Fully Paid,36 months,536
+Dec-2010,Charged Off,36 months,70
+Dec-2010,Charged Off,60 months,73
+Dec-2010,Does not meet the credit policy. Status:Charged Off,36 months,7
+Dec-2010,Does not meet the credit policy. Status:Charged Off,60 months,11
+Dec-2010,Does not meet the credit policy. Status:Fully Paid,36 months,24
+Dec-2010,Does not meet the credit policy. Status:Fully Paid,60 months,24
+Dec-2010,Fully Paid,36 months,795
+Dec-2010,Fully Paid,60 months,331
+Dec-2011,Charged Off,36 months,197
+Dec-2011,Charged Off,60 months,234
+Dec-2011,Fully Paid,36 months,1218
+Dec-2011,Fully Paid,60 months,618
+Dec-2012,Charged Off,36 months,579
+Dec-2012,Charged Off,60 months,337
+Dec-2012,Fully Paid,36 months,4225
+Dec-2012,Fully Paid,60 months,925
+Dec-2013,Charged Off,36 months,1307
+Dec-2013,Charged Off,60 months,992
+Dec-2013,Current,60 months,4
+Dec-2013,Fully Paid,36 months,9782
+Dec-2013,Fully Paid,60 months,2931
+Dec-2013,In Grace Period,60 months,1
+Dec-2013,Late (31-120 days),60 months,3
+Dec-2014,Charged Off,36 months,947
+Dec-2014,Charged Off,60 months,784
+Dec-2014,Current,60 months,906
+Dec-2014,Fully Paid,36 months,5927
+Dec-2014,Fully Paid,60 months,1709
+Dec-2014,In Grace Period,60 months,11
+Dec-2014,Late (16-30 days),60 months,3
+Dec-2014,Late (31-120 days),60 months,20
+Dec-2015,Charged Off,36 months,4714
+Dec-2015,Charged Off,60 months,3422
+Dec-2015,Current,36 months,44
+Dec-2015,Current,60 months,4927
+Dec-2015,Default,60 months,1
+Dec-2015,Fully Paid,36 months,25527
+Dec-2015,Fully Paid,60 months,5339
+Dec-2015,In Grace Period,36 months,7
+Dec-2015,In Grace Period,60 months,88
+Dec-2015,Late (16-30 days),60 months,40
+Dec-2015,Late (31-120 days),36 months,47
+Dec-2015,Late (31-120 days),60 months,187
+Dec-2016,Charged Off,36 months,3440
+Dec-2016,Charged Off,60 months,1389
+Dec-2016,Current,36 months,12024
+Dec-2016,Current,60 months,3927
+Dec-2016,Default,36 months,2
+Dec-2016,Default,60 months,1
+Dec-2016,Fully Paid,36 months,11912
+Dec-2016,Fully Paid,60 months,2632
+Dec-2016,In Grace Period,36 months,126
+Dec-2016,In Grace Period,60 months,55
+Dec-2016,Late (16-30 days),36 months,80
+Dec-2016,Late (16-30 days),60 months,25
+Dec-2016,Late (31-120 days),36 months,401
+Dec-2016,Late (31-120 days),60 months,169
+Dec-2017,Charged Off,36 months,1236
+Dec-2017,Charged Off,60 months,912
+Dec-2017,Current,36 months,18293
+Dec-2017,Current,60 months,8632
+Dec-2017,Fully Paid,36 months,5896
+Dec-2017,Fully Paid,60 months,2019
+Dec-2017,In Grace Period,36 months,121
+Dec-2017,In Grace Period,60 months,88
+Dec-2017,Late (16-30 days),36 months,102
+Dec-2017,Late (16-30 days),60 months,57
+Dec-2017,Late (31-120 days),36 months,484
+Dec-2017,Late (31-120 days),60 months,314
+Dec-2018,Charged Off,36 months,10
+Dec-2018,Charged Off,60 months,3
+Dec-2018,Current,36 months,26364
+Dec-2018,Current,60 months,12176
+Dec-2018,Fully Paid,36 months,923
+Dec-2018,Fully Paid,60 months,312
+Dec-2018,In Grace Period,36 months,91
+Dec-2018,In Grace Period,60 months,37
+Dec-2018,Late (16-30 days),36 months,44
+Dec-2018,Late (16-30 days),60 months,35
+Dec-2018,Late (31-120 days),36 months,109
+Dec-2018,Late (31-120 days),60 months,30
+Feb-2008,Charged Off,36 months,25
+Feb-2008,Does not meet the credit policy. Status:Charged Off,36 months,36
+Feb-2008,Does not meet the credit policy. Status:Fully Paid,36 months,96
+Feb-2008,Fully Paid,36 months,149
+Feb-2009,Charged Off,36 months,34
+Feb-2009,Does not meet the credit policy. Status:Charged Off,36 months,7
+Feb-2009,Does not meet the credit policy. Status:Fully Paid,36 months,35
+Feb-2009,Fully Paid,36 months,226
+Feb-2010,Charged Off,36 months,63
+Feb-2010,Does not meet the credit policy. Status:Charged Off,36 months,12
+Feb-2010,Does not meet the credit policy. Status:Fully Paid,36 months,43
+Feb-2010,Fully Paid,36 months,564
+Feb-2011,Charged Off,36 months,67
+Feb-2011,Charged Off,60 months,102
+Feb-2011,Fully Paid,36 months,764
+Feb-2011,Fully Paid,60 months,365
+Feb-2012,Charged Off,36 months,284
+Feb-2012,Charged Off,60 months,137
+Feb-2012,Fully Paid,36 months,1799
+Feb-2012,Fully Paid,60 months,340
+Feb-2013,Charged Off,36 months,777
+Feb-2013,Charged Off,60 months,383
+Feb-2013,Fully Paid,36 months,5234
+Feb-2013,Fully Paid,60 months,1167
+Feb-2014,Charged Off,36 months,1415
+Feb-2014,Charged Off,60 months,1110
+Feb-2014,Current,60 months,44
+Feb-2014,Fully Paid,36 months,9528
+Feb-2014,Fully Paid,60 months,3152
+Feb-2014,In Grace Period,60 months,2
+Feb-2014,Late (16-30 days),60 months,4
+Feb-2014,Late (31-120 days),60 months,14
+Feb-2015,Charged Off,36 months,2270
+Feb-2015,Charged Off,60 months,1928
+Feb-2015,Current,60 months,2021
+Feb-2015,Fully Paid,36 months,13753
+Feb-2015,Fully Paid,60 months,3705
+Feb-2015,In Grace Period,60 months,32
+Feb-2015,Late (16-30 days),60 months,12
+Feb-2015,Late (31-120 days),60 months,49
+Feb-2016,Charged Off,36 months,4289
+Feb-2016,Charged Off,60 months,2445
+Feb-2016,Current,36 months,258
+Feb-2016,Current,60 months,4241
+Feb-2016,Fully Paid,36 months,23874
+Feb-2016,Fully Paid,60 months,3991
+Feb-2016,In Grace Period,36 months,19
+Feb-2016,In Grace Period,60 months,76
+Feb-2016,Late (16-30 days),36 months,19
+Feb-2016,Late (16-30 days),60 months,33
+Feb-2016,Late (31-120 days),36 months,150
+Feb-2016,Late (31-120 days),60 months,134
+Feb-2017,Charged Off,36 months,2129
+Feb-2017,Charged Off,60 months,998
+Feb-2017,Current,36 months,9580
+Feb-2017,Current,60 months,4017
+Feb-2017,Fully Paid,36 months,8286
+Feb-2017,Fully Paid,60 months,2055
+Feb-2017,In Grace Period,36 months,113
+Feb-2017,In Grace Period,60 months,64
+Feb-2017,Late (16-30 days),36 months,61
+Feb-2017,Late (16-30 days),60 months,32
+Feb-2017,Late (31-120 days),36 months,284
+Feb-2017,Late (31-120 days),60 months,144
+Feb-2018,Charged Off,36 months,793
+Feb-2018,Charged Off,60 months,522
+Feb-2018,Current,36 months,17333
+Feb-2018,Current,60 months,7649
+Feb-2018,Default,60 months,1
+Feb-2018,Fully Paid,36 months,4107
+Feb-2018,Fully Paid,60 months,1329
+Feb-2018,In Grace Period,36 months,136
+Feb-2018,In Grace Period,60 months,73
+Feb-2018,Late (16-30 days),36 months,69
+Feb-2018,Late (16-30 days),60 months,50
+Feb-2018,Late (31-120 days),36 months,408
+Feb-2018,Late (31-120 days),60 months,276
+Jan-2008,Charged Off,36 months,31
+Jan-2008,Does not meet the credit policy. Status:Charged Off,36 months,53
+Jan-2008,Does not meet the credit policy. Status:Fully Paid,36 months,81
+Jan-2008,Fully Paid,36 months,140
+Jan-2009,Charged Off,36 months,28
+Jan-2009,Does not meet the credit policy. Status:Charged Off,36 months,13
+Jan-2009,Does not meet the credit policy. Status:Fully Paid,36 months,17
+Jan-2009,Fully Paid,36 months,211
+Jan-2010,Charged Off,36 months,76
+Jan-2010,Does not meet the credit policy. Status:Charged Off,36 months,16
+Jan-2010,Does not meet the credit policy. Status:Fully Paid,36 months,57
+Jan-2010,Fully Paid,36 months,513
+Jan-2011,Charged Off,36 months,95
+Jan-2011,Charged Off,60 months,91
+Jan-2011,Fully Paid,36 months,854
+Jan-2011,Fully Paid,60 months,340
+Jan-2012,Charged Off,36 months,284
+Jan-2012,Charged Off,60 months,156
+Jan-2012,Fully Paid,36 months,1774
+Jan-2012,Fully Paid,60 months,388
+Jan-2013,Charged Off,36 months,696
+Jan-2013,Charged Off,60 months,354
+Jan-2013,Fully Paid,36 months,4841
+Jan-2013,Fully Paid,60 months,981
+Jan-2014,Charged Off,36 months,1433
+Jan-2014,Charged Off,60 months,1044
+Jan-2014,Current,60 months,5
+Jan-2014,Fully Paid,36 months,10062
+Jan-2014,Fully Paid,60 months,3075
+Jan-2014,In Grace Period,60 months,2
+Jan-2014,Late (16-30 days),60 months,1
+Jan-2014,Late (31-120 days),60 months,6
+Jan-2015,Charged Off,36 months,3516
+Jan-2015,Charged Off,60 months,2942
+Jan-2015,Current,36 months,1
+Jan-2015,Current,60 months,2778
+Jan-2015,Fully Paid,36 months,20115
+Jan-2015,Fully Paid,60 months,5643
+Jan-2015,In Grace Period,60 months,28
+Jan-2015,Late (16-30 days),60 months,8
+Jan-2015,Late (31-120 days),60 months,76
+Jan-2016,Charged Off,36 months,3233
+Jan-2016,Charged Off,60 months,2229
+Jan-2016,Current,36 months,48
+Jan-2016,Current,60 months,3618
+Jan-2016,Fully Paid,36 months,19299
+Jan-2016,Fully Paid,60 months,3636
+Jan-2016,In Grace Period,36 months,7
+Jan-2016,In Grace Period,60 months,50
+Jan-2016,Late (16-30 days),36 months,5
+Jan-2016,Late (16-30 days),60 months,21
+Jan-2016,Late (31-120 days),36 months,83
+Jan-2016,Late (31-120 days),60 months,137
+Jan-2017,Charged Off,36 months,2612
+Jan-2017,Charged Off,60 months,1107
+Jan-2017,Current,36 months,10695
+Jan-2017,Current,60 months,3984
+Jan-2017,Default,36 months,1
+Jan-2017,Fully Paid,36 months,10307
+Jan-2017,Fully Paid,60 months,2368
+Jan-2017,In Grace Period,36 months,145
+Jan-2017,In Grace Period,60 months,56
+Jan-2017,Late (16-30 days),36 months,50
+Jan-2017,Late (16-30 days),60 months,22
+Jan-2017,Late (31-120 days),36 months,342
+Jan-2017,Late (31-120 days),60 months,146
+Jan-2018,Charged Off,36 months,987
+Jan-2018,Charged Off,60 months,685
+Jan-2018,Current,36 months,18463
+Jan-2018,Current,60 months,8243
+Jan-2018,Default,36 months,1
+Jan-2018,Default,60 months,1
+Jan-2018,Fully Paid,36 months,5321
+Jan-2018,Fully Paid,60 months,1605
+Jan-2018,In Grace Period,36 months,178
+Jan-2018,In Grace Period,60 months,89
+Jan-2018,Late (16-30 days),36 months,59
+Jan-2018,Late (16-30 days),60 months,51
+Jan-2018,Late (31-120 days),36 months,404
+Jan-2018,Late (31-120 days),60 months,260
+Jul-2007,Does not meet the credit policy. Status:Charged Off,36 months,7
+Jul-2007,Does not meet the credit policy. Status:Fully Paid,36 months,26
+Jul-2007,Fully Paid,36 months,30
+Jul-2008,Charged Off,36 months,17
+Jul-2008,Does not meet the credit policy. Status:Charged Off,36 months,13
+Jul-2008,Does not meet the credit policy. Status:Fully Paid,36 months,45
+Jul-2008,Fully Paid,36 months,66
+Jul-2009,Charged Off,36 months,47
+Jul-2009,Does not meet the credit policy. Status:Charged Off,36 months,11
+Jul-2009,Does not meet the credit policy. Status:Fully Paid,36 months,26
+Jul-2009,Fully Paid,36 months,327
+Jul-2010,Charged Off,36 months,65
+Jul-2010,Charged Off,60 months,72
+Jul-2010,Does not meet the credit policy. Status:Charged Off,36 months,8
+Jul-2010,Does not meet the credit policy. Status:Charged Off,60 months,14
+Jul-2010,Does not meet the credit policy. Status:Fully Paid,36 months,34
+Jul-2010,Does not meet the credit policy. Status:Fully Paid,60 months,29
+Jul-2010,Fully Paid,36 months,678
+Jul-2010,Fully Paid,60 months,304
+Jul-2011,Charged Off,36 months,132
+Jul-2011,Charged Off,60 months,150
+Jul-2011,Fully Paid,36 months,1156
+Jul-2011,Fully Paid,60 months,437
+Jul-2012,Charged Off,36 months,584
+Jul-2012,Charged Off,60 months,235
+Jul-2012,Fully Paid,36 months,3197
+Jul-2012,Fully Paid,60 months,611
+Jul-2013,Charged Off,36 months,1129
+Jul-2013,Charged Off,60 months,725
+Jul-2013,Fully Paid,36 months,7849
+Jul-2013,Fully Paid,60 months,2207
+Jul-2014,Charged Off,36 months,2698
+Jul-2014,Charged Off,60 months,2476
+Jul-2014,Current,60 months,1681
+Jul-2014,Fully Paid,36 months,17243
+Jul-2014,Fully Paid,60 months,5130
+Jul-2014,In Grace Period,60 months,23
+Jul-2014,Late (16-30 days),60 months,8
+Jul-2014,Late (31-120 days),60 months,47
+Jul-2015,Charged Off,36 months,4512
+Jul-2015,Charged Off,60 months,3788
+Jul-2015,Current,36 months,2
+Jul-2015,Current,60 months,4684
+Jul-2015,Fully Paid,36 months,26352
+Jul-2015,Fully Paid,60 months,6401
+Jul-2015,In Grace Period,60 months,59
+Jul-2015,Late (16-30 days),60 months,25
+Jul-2015,Late (31-120 days),60 months,139
+Jul-2016,Charged Off,36 months,3877
+Jul-2016,Charged Off,60 months,1904
+Jul-2016,Current,36 months,8392
+Jul-2016,Current,60 months,3967
+Jul-2016,Fully Paid,36 months,12710
+Jul-2016,Fully Paid,60 months,3233
+Jul-2016,In Grace Period,36 months,103
+Jul-2016,In Grace Period,60 months,62
+Jul-2016,Late (16-30 days),36 months,37
+Jul-2016,Late (16-30 days),60 months,24
+Jul-2016,Late (31-120 days),36 months,256
+Jul-2016,Late (31-120 days),60 months,131
+Jul-2017,Charged Off,36 months,2363
+Jul-2017,Charged Off,60 months,1236
+Jul-2017,Current,36 months,16669
+Jul-2017,Current,60 months,6650
+Jul-2017,Default,36 months,2
+Jul-2017,Fully Paid,36 months,8997
+Jul-2017,Fully Paid,60 months,2361
+Jul-2017,In Grace Period,36 months,168
+Jul-2017,In Grace Period,60 months,115
+Jul-2017,Late (16-30 days),36 months,65
+Jul-2017,Late (16-30 days),60 months,42
+Jul-2017,Late (31-120 days),36 months,474
+Jul-2017,Late (31-120 days),60 months,273
+Jul-2018,Charged Off,36 months,361
+Jul-2018,Charged Off,60 months,168
+Jul-2018,Current,36 months,26541
+Jul-2018,Current,60 months,11119
+Jul-2018,Default,36 months,1
+Jul-2018,Fully Paid,36 months,2858
+Jul-2018,Fully Paid,60 months,929
+Jul-2018,In Grace Period,36 months,196
+Jul-2018,In Grace Period,60 months,102
+Jul-2018,Late (16-30 days),36 months,76
+Jul-2018,Late (16-30 days),60 months,40
+Jul-2018,Late (31-120 days),36 months,445
+Jul-2018,Late (31-120 days),60 months,253
+Jun-2007,Does not meet the credit policy. Status:Charged Off,36 months,3
+Jun-2007,Does not meet the credit policy. Status:Fully Paid,36 months,20
+Jun-2007,Fully Paid,36 months,1
+Jun-2008,Charged Off,36 months,7
+Jun-2008,Does not meet the credit policy. Status:Charged Off,36 months,15
+Jun-2008,Does not meet the credit policy. Status:Fully Paid,36 months,43
+Jun-2008,Fully Paid,36 months,59
+Jun-2009,Charged Off,36 months,43
+Jun-2009,Does not meet the credit policy. Status:Charged Off,36 months,15
+Jun-2009,Does not meet the credit policy. Status:Fully Paid,36 months,35
+Jun-2009,Fully Paid,36 months,313
+Jun-2010,Charged Off,36 months,65
+Jun-2010,Charged Off,60 months,101
+Jun-2010,Does not meet the credit policy. Status:Charged Off,36 months,12
+Jun-2010,Does not meet the credit policy. Status:Charged Off,60 months,18
+Jun-2010,Does not meet the credit policy. Status:Fully Paid,36 months,23
+Jun-2010,Does not meet the credit policy. Status:Fully Paid,60 months,23
+Jun-2010,Fully Paid,36 months,539
+Jun-2010,Fully Paid,60 months,324
+Jun-2011,Charged Off,36 months,130
+Jun-2011,Charged Off,60 months,141
+Jun-2011,Fully Paid,36 months,1129
+Jun-2011,Fully Paid,60 months,435
+Jun-2012,Charged Off,36 months,476
+Jun-2012,Charged Off,60 months,238
+Jun-2012,Fully Paid,36 months,2572
+Jun-2012,Fully Paid,60 months,531
+Jun-2013,Charged Off,36 months,1033
+Jun-2013,Charged Off,60 months,728
+Jun-2013,Fully Paid,36 months,7094
+Jun-2013,Fully Paid,60 months,2044
+Jun-2014,Charged Off,36 months,1597
+Jun-2014,Charged Off,60 months,1528
+Jun-2014,Current,60 months,945
+Jun-2014,Fully Paid,36 months,9911
+Jun-2014,Fully Paid,60 months,3150
+Jun-2014,In Grace Period,60 months,18
+Jun-2014,Late (16-30 days),60 months,3
+Jun-2014,Late (31-120 days),60 months,27
+Jun-2015,Charged Off,36 months,2928
+Jun-2015,Charged Off,60 months,2366
+Jun-2015,Current,60 months,2876
+Jun-2015,Fully Paid,36 months,16136
+Jun-2015,Fully Paid,60 months,4016
+Jun-2015,In Grace Period,60 months,47
+Jun-2015,Late (16-30 days),60 months,22
+Jun-2015,Late (31-120 days),60 months,94
+Jun-2016,Charged Off,36 months,3325
+Jun-2016,Charged Off,60 months,1715
+Jun-2016,Current,36 months,8078
+Jun-2016,Current,60 months,3675
+Jun-2016,Fully Paid,36 months,12865
+Jun-2016,Fully Paid,60 months,2829
+Jun-2016,In Grace Period,36 months,96
+Jun-2016,In Grace Period,60 months,51
+Jun-2016,Late (16-30 days),36 months,50
+Jun-2016,Late (16-30 days),60 months,31
+Jun-2016,Late (31-120 days),36 months,186
+Jun-2016,Late (31-120 days),60 months,118
+Jun-2017,Charged Off,36 months,2396
+Jun-2017,Charged Off,60 months,1206
+Jun-2017,Current,36 months,15441
+Jun-2017,Current,60 months,6416
+Jun-2017,Default,36 months,1
+Jun-2017,Default,60 months,1
+Jun-2017,Fully Paid,36 months,9257
+Jun-2017,Fully Paid,60 months,2374
+Jun-2017,In Grace Period,36 months,134
+Jun-2017,In Grace Period,60 months,56
+Jun-2017,Late (16-30 days),36 months,94
+Jun-2017,Late (16-30 days),60 months,48
+Jun-2017,Late (31-120 days),36 months,462
+Jun-2017,Late (31-120 days),60 months,201
+Jun-2018,Charged Off,36 months,455
+Jun-2018,Charged Off,60 months,326
+Jun-2018,Current,36 months,24719
+Jun-2018,Current,60 months,10765
+Jun-2018,Default,36 months,1
+Jun-2018,Fully Paid,36 months,3169
+Jun-2018,Fully Paid,60 months,942
+Jun-2018,In Grace Period,36 months,155
+Jun-2018,In Grace Period,60 months,95
+Jun-2018,Late (16-30 days),36 months,118
+Jun-2018,Late (16-30 days),60 months,59
+Jun-2018,Late (31-120 days),36 months,445
+Jun-2018,Late (31-120 days),60 months,284
+Mar-2008,Charged Off,36 months,40
+Mar-2008,Does not meet the credit policy. Status:Charged Off,36 months,49
+Mar-2008,Does not meet the credit policy. Status:Fully Paid,36 months,117
+Mar-2008,Fully Paid,36 months,196
+Mar-2009,Charged Off,36 months,31
+Mar-2009,Does not meet the credit policy. Status:Charged Off,36 months,10
+Mar-2009,Does not meet the credit policy. Status:Fully Paid,36 months,38
+Mar-2009,Fully Paid,36 months,245
+Mar-2010,Charged Off,36 months,69
+Mar-2010,Does not meet the credit policy. Status:Charged Off,36 months,18
+Mar-2010,Does not meet the credit policy. Status:Fully Paid,36 months,73
+Mar-2010,Fully Paid,36 months,668
+Mar-2011,Charged Off,36 months,76
+Mar-2011,Charged Off,60 months,134
+Mar-2011,Fully Paid,36 months,761
+Mar-2011,Fully Paid,60 months,477
+Mar-2012,Charged Off,36 months,290
+Mar-2012,Charged Off,60 months,153
+Mar-2012,Fully Paid,36 months,2067
+Mar-2012,Fully Paid,60 months,404
+Mar-2013,Charged Off,36 months,791
+Mar-2013,Charged Off,60 months,409
+Mar-2013,Fully Paid,36 months,5649
+Mar-2013,Fully Paid,60 months,1424
+Mar-2014,Charged Off,36 months,1536
+Mar-2014,Charged Off,60 months,1213
+Mar-2014,Current,60 months,283
+Mar-2014,Fully Paid,36 months,10100
+Mar-2014,Fully Paid,60 months,3345
+Mar-2014,In Grace Period,60 months,13
+Mar-2014,Late (16-30 days),60 months,7
+Mar-2014,Late (31-120 days),60 months,16
+Mar-2015,Charged Off,36 months,2605
+Mar-2015,Charged Off,60 months,2174
+Mar-2015,Current,60 months,2354
+Mar-2015,Fully Paid,36 months,14309
+Mar-2015,Fully Paid,60 months,3843
+Mar-2015,In Grace Period,60 months,32
+Mar-2015,Late (16-30 days),60 months,18
+Mar-2015,Late (31-120 days),60 months,65
+Mar-2016,Charged Off,36 months,6936
+Mar-2016,Charged Off,60 months,3658
+Mar-2016,Current,36 months,5232
+Mar-2016,Current,60 months,6939
+Mar-2016,Default,36 months,1
+Mar-2016,Fully Paid,36 months,32153
+Mar-2016,Fully Paid,60 months,6190
+Mar-2016,In Grace Period,36 months,157
+Mar-2016,In Grace Period,60 months,100
+Mar-2016,Late (16-30 days),36 months,60
+Mar-2016,Late (16-30 days),60 months,38
+Mar-2016,Late (31-120 days),36 months,297
+Mar-2016,Late (31-120 days),60 months,231
+Mar-2017,Charged Off,36 months,2611
+Mar-2017,Charged Off,60 months,1291
+Mar-2017,Current,36 months,13976
+Mar-2017,Current,60 months,5320
+Mar-2017,Default,36 months,1
+Mar-2017,Default,60 months,1
+Mar-2017,Fully Paid,36 months,10629
+Mar-2017,Fully Paid,60 months,2478
+Mar-2017,In Grace Period,36 months,153
+Mar-2017,In Grace Period,60 months,68
+Mar-2017,Late (16-30 days),36 months,78
+Mar-2017,Late (16-30 days),60 months,32
+Mar-2017,Late (31-120 days),36 months,357
+Mar-2017,Late (31-120 days),60 months,186
+Mar-2018,Charged Off,36 months,868
+Mar-2018,Charged Off,60 months,528
+Mar-2018,Current,36 months,21232
+Mar-2018,Current,60 months,9205
+Mar-2018,Default,36 months,1
+Mar-2018,Fully Paid,36 months,4351
+Mar-2018,Fully Paid,60 months,1430
+Mar-2018,In Grace Period,36 months,123
+Mar-2018,In Grace Period,60 months,75
+Mar-2018,Late (16-30 days),36 months,100
+Mar-2018,Late (16-30 days),60 months,54
+Mar-2018,Late (31-120 days),36 months,478
+Mar-2018,Late (31-120 days),60 months,326
+May-2008,Charged Off,36 months,10
+May-2008,Does not meet the credit policy. Status:Charged Off,36 months,15
+May-2008,Does not meet the credit policy. Status:Fully Paid,36 months,29
+May-2008,Fully Paid,36 months,61
+May-2009,Charged Off,36 months,42
+May-2009,Does not meet the credit policy. Status:Charged Off,36 months,9
+May-2009,Does not meet the credit policy. Status:Fully Paid,36 months,31
+May-2009,Fully Paid,36 months,277
+May-2010,Charged Off,36 months,89
+May-2010,Charged Off,60 months,36
+May-2010,Does not meet the credit policy. Status:Charged Off,36 months,15
+May-2010,Does not meet the credit policy. Status:Charged Off,60 months,4
+May-2010,Does not meet the credit policy. Status:Fully Paid,36 months,39
+May-2010,Does not meet the credit policy. Status:Fully Paid,60 months,11
+May-2010,Fully Paid,36 months,664
+May-2010,Fully Paid,60 months,131
+May-2011,Charged Off,36 months,113
+May-2011,Charged Off,60 months,177
+May-2011,Fully Paid,36 months,844
+May-2011,Fully Paid,60 months,570
+May-2012,Charged Off,36 months,385
+May-2012,Charged Off,60 months,184
+May-2012,Fully Paid,36 months,2356
+May-2012,Fully Paid,60 months,475
+May-2013,Charged Off,36 months,1021
+May-2013,Charged Off,60 months,699
+May-2013,Fully Paid,36 months,6750
+May-2013,Fully Paid,60 months,1880
+May-2014,Charged Off,36 months,1752
+May-2014,Charged Off,60 months,1569
+May-2014,Current,60 months,963
+May-2014,Fully Paid,36 months,11356
+May-2014,Fully Paid,60 months,3421
+May-2014,In Grace Period,60 months,11
+May-2014,Late (16-30 days),60 months,6
+May-2014,Late (31-120 days),60 months,21
+May-2015,Charged Off,36 months,3280
+May-2015,Charged Off,60 months,2602
+May-2015,Current,60 months,3065
+May-2015,Fully Paid,36 months,18259
+May-2015,Fully Paid,60 months,4570
+May-2015,In Grace Period,60 months,34
+May-2015,Late (16-30 days),60 months,22
+May-2015,Late (31-120 days),60 months,81
+May-2016,Charged Off,36 months,3508
+May-2016,Charged Off,60 months,1231
+May-2016,Current,36 months,6884
+May-2016,Current,60 months,2968
+May-2016,Default,36 months,1
+May-2016,Default,60 months,1
+May-2016,Fully Paid,36 months,11152
+May-2016,Fully Paid,60 months,2217
+May-2016,In Grace Period,36 months,61
+May-2016,In Grace Period,60 months,35
+May-2016,Late (16-30 days),36 months,55
+May-2016,Late (16-30 days),60 months,22
+May-2016,Late (31-120 days),36 months,170
+May-2016,Late (31-120 days),60 months,98
+May-2017,Charged Off,36 months,2638
+May-2017,Charged Off,60 months,1228
+May-2017,Current,36 months,14433
+May-2017,Current,60 months,6115
+May-2017,Default,36 months,1
+May-2017,Default,60 months,1
+May-2017,Fully Paid,36 months,9760
+May-2017,Fully Paid,60 months,2525
+May-2017,In Grace Period,36 months,164
+May-2017,In Grace Period,60 months,81
+May-2017,Late (16-30 days),36 months,55
+May-2017,Late (16-30 days),60 months,33
+May-2017,Late (31-120 days),36 months,405
+May-2017,Late (31-120 days),60 months,242
+May-2018,Charged Off,36 months,744
+May-2018,Charged Off,60 months,458
+May-2018,Current,36 months,26771
+May-2018,Current,60 months,11478
+May-2018,Default,60 months,1
+May-2018,Fully Paid,36 months,4084
+May-2018,Fully Paid,60 months,1345
+May-2018,In Grace Period,36 months,222
+May-2018,In Grace Period,60 months,144
+May-2018,Late (16-30 days),36 months,111
+May-2018,Late (16-30 days),60 months,70
+May-2018,Late (31-120 days),36 months,540
+May-2018,Late (31-120 days),60 months,343
+Nov-2007,Charged Off,36 months,7
+Nov-2007,Does not meet the credit policy. Status:Charged Off,36 months,27
+Nov-2007,Does not meet the credit policy. Status:Fully Paid,36 months,48
+Nov-2007,Fully Paid,36 months,30
+Nov-2008,Charged Off,36 months,31
+Nov-2008,Does not meet the credit policy. Status:Charged Off,36 months,8
+Nov-2008,Does not meet the credit policy. Status:Fully Paid,36 months,17
+Nov-2008,Fully Paid,36 months,153
+Nov-2009,Charged Off,36 months,83
+Nov-2009,Does not meet the credit policy. Status:Charged Off,36 months,14
+Nov-2009,Does not meet the credit policy. Status:Fully Paid,36 months,46
+Nov-2009,Fully Paid,36 months,519
+Nov-2010,Charged Off,36 months,59
+Nov-2010,Charged Off,60 months,83
+Nov-2010,Does not meet the credit policy. Status:Charged Off,36 months,15
+Nov-2010,Does not meet the credit policy. Status:Charged Off,60 months,18
+Nov-2010,Does not meet the credit policy. Status:Fully Paid,36 months,41
+Nov-2010,Does not meet the credit policy. Status:Fully Paid,60 months,29
+Nov-2010,Fully Paid,36 months,650
+Nov-2010,Fully Paid,60 months,329
+Nov-2011,Charged Off,36 months,156
+Nov-2011,Charged Off,60 months,188
+Nov-2011,Fully Paid,36 months,1388
+Nov-2011,Fully Paid,60 months,500
+Nov-2012,Charged Off,36 months,692
+Nov-2012,Charged Off,60 months,337
+Nov-2012,Fully Paid,36 months,4483
+Nov-2012,Fully Paid,60 months,870
+Nov-2013,Charged Off,36 months,1303
+Nov-2013,Charged Off,60 months,963
+Nov-2013,Fully Paid,36 months,9595
+Nov-2013,Fully Paid,60 months,2859
+Nov-2014,Charged Off,36 months,2358
+Nov-2014,Charged Off,60 months,2063
+Nov-2014,Current,60 months,2010
+Nov-2014,Fully Paid,36 months,14215
+Nov-2014,Fully Paid,60 months,4321
+Nov-2014,In Grace Period,60 months,30
+Nov-2014,Late (16-30 days),60 months,7
+Nov-2014,Late (31-120 days),60 months,50
+Nov-2015,Charged Off,36 months,3730
+Nov-2015,Charged Off,60 months,2810
+Nov-2015,Current,36 months,16
+Nov-2015,Current,60 months,4376
+Nov-2015,Fully Paid,36 months,21512
+Nov-2015,Fully Paid,60 months,4856
+Nov-2015,In Grace Period,36 months,1
+Nov-2015,In Grace Period,60 months,77
+Nov-2015,Late (16-30 days),36 months,2
+Nov-2015,Late (16-30 days),60 months,19
+Nov-2015,Late (31-120 days),36 months,8
+Nov-2015,Late (31-120 days),60 months,123
+Nov-2016,Charged Off,36 months,3226
+Nov-2016,Charged Off,60 months,1384
+Nov-2016,Current,36 months,10776
+Nov-2016,Current,60 months,4059
+Nov-2016,Default,36 months,2
+Nov-2016,Fully Paid,36 months,11698
+Nov-2016,Fully Paid,60 months,2688
+Nov-2016,In Grace Period,36 months,148
+Nov-2016,In Grace Period,60 months,68
+Nov-2016,Late (16-30 days),36 months,74
+Nov-2016,Late (16-30 days),60 months,31
+Nov-2016,Late (31-120 days),36 months,285
+Nov-2016,Late (31-120 days),60 months,152
+Nov-2017,Charged Off,36 months,1575
+Nov-2017,Charged Off,60 months,954
+Nov-2017,Current,36 months,19984
+Nov-2017,Current,60 months,9015
+Nov-2017,Default,36 months,2
+Nov-2017,Default,60 months,1
+Nov-2017,Fully Paid,36 months,7344
+Nov-2017,Fully Paid,60 months,2236
+Nov-2017,In Grace Period,36 months,177
+Nov-2017,In Grace Period,60 months,107
+Nov-2017,Late (16-30 days),36 months,108
+Nov-2017,Late (16-30 days),60 months,52
+Nov-2017,Late (31-120 days),36 months,466
+Nov-2017,Late (31-120 days),60 months,322
+Nov-2018,Charged Off,36 months,21
+Nov-2018,Charged Off,60 months,3
+Nov-2018,Current,36 months,27255
+Nov-2018,Current,60 months,12524
+Nov-2018,Fully Paid,36 months,1178
+Nov-2018,Fully Paid,60 months,430
+Nov-2018,In Grace Period,36 months,84
+Nov-2018,In Grace Period,60 months,45
+Nov-2018,Late (16-30 days),36 months,89
+Nov-2018,Late (16-30 days),60 months,49
+Nov-2018,Late (31-120 days),36 months,200
+Nov-2018,Late (31-120 days),60 months,95
+Oct-2007,Charged Off,36 months,10
+Oct-2007,Does not meet the credit policy. Status:Charged Off,36 months,24
+Oct-2007,Does not meet the credit policy. Status:Fully Paid,36 months,34
+Oct-2007,Fully Paid,36 months,37
+Oct-2008,Charged Off,36 months,15
+Oct-2008,Does not meet the credit policy. Status:Charged Off,36 months,6
+Oct-2008,Does not meet the credit policy. Status:Fully Paid,36 months,20
+Oct-2008,Fully Paid,36 months,81
+Oct-2009,Charged Off,36 months,87
+Oct-2009,Does not meet the credit policy. Status:Charged Off,36 months,13
+Oct-2009,Does not meet the credit policy. Status:Fully Paid,36 months,46
+Oct-2009,Fully Paid,36 months,458
+Oct-2010,Charged Off,36 months,73
+Oct-2010,Charged Off,60 months,88
+Oct-2010,Does not meet the credit policy. Status:Charged Off,36 months,12
+Oct-2010,Does not meet the credit policy. Status:Charged Off,60 months,16
+Oct-2010,Does not meet the credit policy. Status:Fully Paid,36 months,51
+Oct-2010,Does not meet the credit policy. Status:Fully Paid,60 months,20
+Oct-2010,Fully Paid,36 months,596
+Oct-2010,Fully Paid,60 months,376
+Oct-2011,Charged Off,36 months,156
+Oct-2011,Charged Off,60 months,157
+Oct-2011,Fully Paid,36 months,1255
+Oct-2011,Fully Paid,60 months,550
+Oct-2012,Charged Off,36 months,678
+Oct-2012,Charged Off,60 months,284
+Oct-2012,Fully Paid,36 months,4524
+Oct-2012,Fully Paid,60 months,777
+Oct-2013,Charged Off,36 months,1198
+Oct-2013,Charged Off,60 months,1019
+Oct-2013,Current,60 months,2
+Oct-2013,Fully Paid,36 months,8795
+Oct-2013,Fully Paid,60 months,3115
+Oct-2014,Charged Off,36 months,3962
+Oct-2014,Charged Off,60 months,3141
+Oct-2014,Current,60 months,2590
+Oct-2014,Fully Paid,36 months,22611
+Oct-2014,Fully Paid,60 months,6358
+Oct-2014,In Grace Period,60 months,37
+Oct-2014,Late (16-30 days),60 months,17
+Oct-2014,Late (31-120 days),60 months,67
+Oct-2015,Charged Off,36 months,4694
+Oct-2015,Charged Off,60 months,3494
+Oct-2015,Current,36 months,8
+Oct-2015,Current,60 months,5361
+Oct-2015,Fully Paid,36 months,28492
+Oct-2015,Fully Paid,60 months,6306
+Oct-2015,In Grace Period,36 months,1
+Oct-2015,In Grace Period,60 months,61
+Oct-2015,Late (16-30 days),36 months,3
+Oct-2015,Late (16-30 days),60 months,39
+Oct-2015,Late (31-120 days),36 months,4
+Oct-2015,Late (31-120 days),60 months,168
+Oct-2016,Charged Off,36 months,2971
+Oct-2016,Charged Off,60 months,1284
+Oct-2016,Current,36 months,9501
+Oct-2016,Current,60 months,3658
+Oct-2016,Default,36 months,1
+Oct-2016,Fully Paid,36 months,11852
+Oct-2016,Fully Paid,60 months,2849
+Oct-2016,In Grace Period,36 months,106
+Oct-2016,In Grace Period,60 months,55
+Oct-2016,Late (16-30 days),36 months,50
+Oct-2016,Late (16-30 days),60 months,23
+Oct-2016,Late (31-120 days),36 months,265
+Oct-2016,Late (31-120 days),60 months,157
+Oct-2017,Charged Off,36 months,1647
+Oct-2017,Charged Off,60 months,998
+Oct-2017,Current,36 months,17333
+Oct-2017,Current,60 months,7690
+Oct-2017,Default,36 months,3
+Oct-2017,Default,60 months,1
+Oct-2017,Fully Paid,36 months,7184
+Oct-2017,Fully Paid,60 months,2093
+Oct-2017,In Grace Period,36 months,154
+Oct-2017,In Grace Period,60 months,127
+Oct-2017,Late (16-30 days),36 months,93
+Oct-2017,Late (16-30 days),60 months,58
+Oct-2017,Late (31-120 days),36 months,475
+Oct-2017,Late (31-120 days),60 months,295
+Oct-2018,Charged Off,36 months,65
+Oct-2018,Charged Off,60 months,20
+Oct-2018,Current,36 months,29707
+Oct-2018,Current,60 months,13650
+Oct-2018,Fully Paid,36 months,1519
+Oct-2018,Fully Paid,60 months,546
+Oct-2018,In Grace Period,36 months,173
+Oct-2018,In Grace Period,60 months,83
+Oct-2018,Late (16-30 days),36 months,81
+Oct-2018,Late (16-30 days),60 months,46
+Oct-2018,Late (31-120 days),36 months,266
+Oct-2018,Late (31-120 days),60 months,149
+Sep-2007,Charged Off,36 months,3
+Sep-2007,Does not meet the credit policy. Status:Charged Off,36 months,10
+Sep-2007,Does not meet the credit policy. Status:Fully Paid,36 months,25
+Sep-2007,Fully Paid,36 months,15
+Sep-2008,Charged Off,36 months,5
+Sep-2008,Does not meet the credit policy. Status:Charged Off,36 months,5
+Sep-2008,Does not meet the credit policy. Status:Fully Paid,36 months,20
+Sep-2008,Fully Paid,36 months,27
+Sep-2009,Charged Off,36 months,57
+Sep-2009,Does not meet the credit policy. Status:Charged Off,36 months,9
+Sep-2009,Does not meet the credit policy. Status:Fully Paid,36 months,49
+Sep-2009,Fully Paid,36 months,392
+Sep-2010,Charged Off,36 months,69
+Sep-2010,Charged Off,60 months,106
+Sep-2010,Does not meet the credit policy. Status:Charged Off,36 months,13
+Sep-2010,Does not meet the credit policy. Status:Charged Off,60 months,18
+Sep-2010,Does not meet the credit policy. Status:Fully Paid,36 months,45
+Sep-2010,Does not meet the credit policy. Status:Fully Paid,60 months,26
+Sep-2010,Fully Paid,36 months,605
+Sep-2010,Fully Paid,60 months,307
+Sep-2011,Charged Off,36 months,146
+Sep-2011,Charged Off,60 months,162
+Sep-2011,Fully Paid,36 months,1222
+Sep-2011,Fully Paid,60 months,537
+Sep-2012,Charged Off,36 months,680
+Sep-2012,Charged Off,60 months,271
+Sep-2012,Fully Paid,36 months,4400
+Sep-2012,Fully Paid,60 months,736
+Sep-2013,Charged Off,36 months,1098
+Sep-2013,Charged Off,60 months,954
+Sep-2013,Fully Paid,36 months,8061
+Sep-2013,Fully Paid,60 months,2874
+Sep-2014,Charged Off,36 months,1044
+Sep-2014,Charged Off,60 months,835
+Sep-2014,Current,60 months,617
+Sep-2014,Fully Paid,36 months,6327
+Sep-2014,Fully Paid,60 months,1754
+Sep-2014,In Grace Period,60 months,11
+Sep-2014,Late (16-30 days),60 months,4
+Sep-2014,Late (31-120 days),60 months,14
+Sep-2015,Charged Off,36 months,2803
+Sep-2015,Charged Off,60 months,2377
+Sep-2015,Current,36 months,1
+Sep-2015,Current,60 months,3311
+Sep-2015,Fully Paid,36 months,15962
+Sep-2015,Fully Paid,60 months,4008
+Sep-2015,In Grace Period,60 months,50
+Sep-2015,Late (16-30 days),60 months,18
+Sep-2015,Late (31-120 days),36 months,1
+Sep-2015,Late (31-120 days),60 months,110
+Sep-2016,Charged Off,36 months,2886
+Sep-2016,Charged Off,60 months,1317
+Sep-2016,Current,36 months,7752
+Sep-2016,Current,60 months,2967
+Sep-2016,Fully Paid,36 months,10342
+Sep-2016,Fully Paid,60 months,2364
+Sep-2016,In Grace Period,36 months,77
+Sep-2016,In Grace Period,60 months,37
+Sep-2016,Late (16-30 days),36 months,45
+Sep-2016,Late (16-30 days),60 months,12
+Sep-2016,Late (31-120 days),36 months,240
+Sep-2016,Late (31-120 days),60 months,105
+Sep-2017,Charged Off,36 months,1971
+Sep-2017,Charged Off,60 months,1376
+Sep-2017,Current,36 months,16643
+Sep-2017,Current,60 months,8385
+Sep-2017,Default,36 months,1
+Sep-2017,Default,60 months,2
+Sep-2017,Fully Paid,36 months,7541
+Sep-2017,Fully Paid,60 months,2515
+Sep-2017,In Grace Period,36 months,149
+Sep-2017,In Grace Period,60 months,134
+Sep-2017,Late (16-30 days),36 months,94
+Sep-2017,Late (16-30 days),60 months,60
+Sep-2017,Late (31-120 days),36 months,495
+Sep-2017,Late (31-120 days),60 months,347
+Sep-2018,Charged Off,36 months,108
+Sep-2018,Charged Off,60 months,65
+Sep-2018,Current,36 months,24512
+Sep-2018,Current,60 months,11294
+Sep-2018,Fully Paid,36 months,1653
+Sep-2018,Fully Paid,60 months,597
+Sep-2018,In Grace Period,36 months,142
+Sep-2018,In Grace Period,60 months,81
+Sep-2018,Late (16-30 days),36 months,70
+Sep-2018,Late (16-30 days),60 months,53
+Sep-2018,Late (31-120 days),36 months,282
+Sep-2018,Late (31-120 days),60 months,169

@@ -1,0 +1,42 @@
+{
+  "input_sha256": "c7a02d041e93bddae16f6c62500bd63cdfff420dfb49386518b068c971ba21b3",
+  "design": "0de4bde78dfa32d31f1d284bc9bbab0f2c2f8b9995d5c40e5c801a6d5961f525",
+  "source_hashes": {
+    "run_stage3.py": "60ac009c8ea6335cfbdfd234a22fb5605fa078deb3c4d0e6b14dfe4c352480af",
+    "stage3_metrics.py": "ab2a0345aa4fe26eef3c65788bb8e42ced90f56c9c83fcf9660822e2307d5d42"
+  },
+  "vendor_commit": "f1e1b9892d3d0d055b117b88df7a2e32f296f7f2",
+  "config": {
+    "alpha": 0.95,
+    "settings": [
+      [
+        32,
+        0.8
+      ],
+      [
+        64,
+        0.9
+      ]
+    ],
+    "seeds": [
+      410,
+      411,
+      412,
+      413,
+      414,
+      415,
+      416,
+      417,
+      418,
+      419
+    ],
+    "folds": [
+      0,
+      1,
+      2
+    ],
+    "historical_eval_budget": 25
+  },
+  "worlds": 150,
+  "comparisons": 300
+}

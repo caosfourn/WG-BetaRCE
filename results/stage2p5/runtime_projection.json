@@ -1,0 +1,14 @@
+{
+  "smoke_elapsed_s": 7.376596000000063,
+  "smoke_command_elapsed_s": 13.714897900000324,
+  "smoke_model_elapsed_s": 4.171910099999877,
+  "smoke_search_elapsed_s": 3.20468290000008,
+  "projected_model_hours_at_6_workers": 16.01936220805508,
+  "projected_search_hours_at_6_workers": 27.339950990625677,
+  "full_worlds": 1170,
+  "models_per_world": 638,
+  "projected_hours_at_6_workers": 43.359313198680766,
+  "config_hash": "4242f554775c9d2c2b1022fc003dab4a3eb519432f3e3cdcd68befa3d71b189c",
+  "prereg_sha256": "b77a658a4be3f23faa33d5dd5474a1392ca3a7f7388141f6a86a73b9e841e6ee",
+  "gate_hours": 12
+}

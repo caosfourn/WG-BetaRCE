@@ -1,0 +1,13 @@
+dataset,direction,target_excess_pp,tau_proposed,anchor_tau_low,anchor_excess_low_pp,anchor_tau_high,anchor_excess_high_pp,mode,uncertainty
+wine_quality,random,3.0,0.19104818335480103,0.1,-0.48036951501154723,0.2,3.246189376443419,log-linear interpolation,provisional: chained F0 floor; <=3 folds/anchor; monotonic log-linear response assumed
+wine_quality,random,6.0,0.2292188918477748,0.2,3.246189376443419,0.4,17.244396392707795,log-linear interpolation,provisional: chained F0 floor; <=3 folds/anchor; monotonic log-linear response assumed
+wine_quality,random,10.0,0.27942804699886925,0.2,3.246189376443419,0.4,17.244396392707795,log-linear interpolation,provisional: chained F0 floor; <=3 folds/anchor; monotonic log-linear response assumed
+wine_quality,boundary_normal,3.0,0.03145229706147721,0.02,-1.4773776546629729,0.05,7.584295612009238,log-linear interpolation,provisional: chained F0 floor; <=3 folds/anchor; monotonic log-linear response assumed
+wine_quality,boundary_normal,6.0,0.042598690823045744,0.02,-1.4773776546629729,0.05,7.584295612009238,log-linear interpolation,provisional: chained F0 floor; <=3 folds/anchor; monotonic log-linear response assumed
+wine_quality,boundary_normal,10.0,0.05511276549228502,0.05,7.584295612009238,0.1,24.78301015697138,log-linear interpolation,provisional: chained F0 floor; <=3 folds/anchor; monotonic log-linear response assumed
+fico,random,3.0,1.8132464819059093,0.2,-9.127098321342926,0.4,-5.314148681055156,log-linear extrapolation above observed range,provisional: chained F0 floor; <=3 folds/anchor; monotonic log-linear response assumed
+fico,random,6.0,3.1282753472081124,0.2,-9.127098321342926,0.4,-5.314148681055156,log-linear extrapolation above observed range,provisional: chained F0 floor; <=3 folds/anchor; monotonic log-linear response assumed
+fico,random,10.0,6.472953349257681,0.2,-9.127098321342926,0.4,-5.314148681055156,log-linear extrapolation above observed range,provisional: chained F0 floor; <=3 folds/anchor; monotonic log-linear response assumed
+fico,boundary_normal,3.0,0.2322089543773532,0.1,-5.050359712230216,0.2,1.5731414868105502,log-linear extrapolation above observed range,provisional: chained F0 floor; <=3 folds/anchor; monotonic log-linear response assumed
+fico,boundary_normal,6.0,0.317852241763804,0.1,-5.050359712230216,0.2,1.5731414868105502,log-linear extrapolation above observed range,provisional: chained F0 floor; <=3 folds/anchor; monotonic log-linear response assumed
+fico,boundary_normal,10.0,0.48308145611003006,0.1,-5.050359712230216,0.2,1.5731414868105502,log-linear extrapolation above observed range,provisional: chained F0 floor; <=3 folds/anchor; monotonic log-linear response assumed

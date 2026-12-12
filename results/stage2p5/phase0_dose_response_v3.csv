@@ -1,0 +1,13 @@
+dataset,direction,family,n_worlds,provisional_n_lt_6,pvalue,slope,trend_distinguishable_from_zero
+fico,boundary_normal,F1,33,False,1.2538097583575303e-10,8.326418079878493,True
+fico,pc1,F1,15,False,0.04168278512188125,2.0388765435282377,True
+fico,random,F1,33,False,1.9745079183500114e-06,6.359257693634994,True
+wine_quality,boundary_normal,F1,33,False,2.044009608612404e-22,20.727010218869104,True
+wine_quality,pc1,F1,15,False,0.00117332020077801,5.960320108709524,True
+wine_quality,random,F1,33,False,0.00014982029934793086,5.583710913891182,True
+fico,boundary_normal,F2,15,False,0.39867285623842774,1.0230661950507445,False
+fico,pc1,F2,15,False,0.8019986171837942,0.38940857492123326,False
+fico,random,F2,15,False,0.6974158480326795,-0.5770311655679699,False
+wine_quality,boundary_normal,F2,15,False,0.8692217853515656,0.08796415287052621,False
+wine_quality,pc1,F2,15,False,0.6384092251592658,-0.3013383656428603,False
+wine_quality,random,F2,15,False,0.394823255855947,-0.5890049919734015,False

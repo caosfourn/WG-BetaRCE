@@ -1,0 +1,309 @@
+bootstrap_replicates: 2000
+bootstrap_seed: 20261122
+commit: f1e1b9892d3d0d055b117b88df7a2e32f296f7f2
+config_hash: eaddf1684a9862d0cc9290ae284ba6b26969ba34a3bdbe554fb9b88401d23c55
+corrected_confidence: 0.95
+data_sha256:
+  diabetes: d765aa828a47e8d3ba2f4de925891be77803fd0e9568d7c213cdf10c8e83d0b2
+  fico: e5a914f742ad7f8472c5417902ec06b321ebc5de1d68ec13f136d62c87a7fbf3
+  wine_quality: b0a9e913e4d6bfa6d2c94038813c3845f0d21b055ab35cd5e27dd116c47cd5a3
+datasets:
+- diabetes
+- fico
+environment_sha256: 24bffe0533c1a71e394f4a69f16fbdeee650e729c9310eeb96d3f8bd8dd28db1
+evaluation_models: 30
+figure_central_mass: 0.9
+figure_deltas:
+- 0.5
+- 0.6
+- 0.7
+- 0.8
+- 0.9
+fold_seed: 345
+folds: 3
+internal_train_fraction: 0.8
+paper_min_width: 64
+plausibility_neighbors: 15
+plot_datasets: []
+pool_corrected: 100
+protocol: D
+queries: 30
+released:
+  betarob:
+    fixed_hps:
+      gs:
+        max_iter: 100
+        n_search_samples: 100
+        p_norm: 2
+        step: 0.1
+        target_proba: 0.5
+    pool_hps:
+      beta:
+      - 0.9
+      delta:
+      - 0.8
+      - 0.9
+      k:
+      - 32
+  defaults:
+  - override hydra/launcher: submitit_slurm
+  dice:
+    diversity_weight:
+    - 0.05
+    - 0.1
+    - 0.2
+    proximity_weight:
+    - 0.05
+    - 0.1
+    - 0.2
+    sparsity_weight:
+    - 0.05
+    - 0.1
+    - 0.2
+  experiments_setup:
+    base_explainers:
+    - gs
+    - dice
+    - face
+    classifiers:
+    - neural_network
+    - lightgbm
+    - logistic_regression
+    cross_validation_folds: 3
+    datasets:
+    - fico
+    - wine_quality
+    - breast_cancer
+    - car_eval
+    - rice
+    - diabetes
+    e2e_explainers:
+    - roar
+    - rbr
+    ex_types:
+    - Architecture
+    - Seed
+    - Bootstrap
+    m2_count: 30
+    metrics_to_calculate:
+    - validity
+    - proximityL1
+    - proximityL2
+    - plausibility
+    - dpow
+    n_pretrain: 50
+    perform_generalizations: false
+    posthoc_explainers:
+    - betarob
+    - robx
+    pretrain: true
+    pretrain_N: 100
+    save_every: 1000
+    x_test_size: 30
+  face:
+    fraction:
+    - 0.1
+    - 0.3
+    - 0.5
+    mode:
+    - knn
+    - epsilon
+  general:
+    data_path: data/
+    log_path: kdd/logs/
+    logging_level: INFO
+    model_path: kdd/models/
+    n_jobs: 1
+    random_seed: 345
+    random_state: 345
+    result_path: kdd/results/
+    save_format: feather
+  gs:
+    max_iter: 100
+    n_search_samples: 100
+    p_norm: 2
+    step: 0.1
+    target_proba: 0.5
+  hydra:
+    launcher:
+      cpus_per_task: 1
+      mem_per_cpu: 6G
+      partition: obl
+      timeout_min: 10080
+  model_hyperparameters:
+    decision_tree:
+      model_base_hyperparameters:
+        classification_threshold: 0.5
+        criterion: gini
+        n_jobs: 1
+        seed: 42
+        verbose: 0
+      model_fixed_hyperparameters:
+        criterion: gini
+        max_depth: 8
+        max_features: sqrt
+        min_samples_leaf: 1
+        min_samples_split: 2
+      model_fixed_seed: 42
+      model_hyperparameters_pool:
+        criterion:
+        - gini
+        - entropy
+        - log_loss
+        max_depth:
+          lower: 5
+          upper: 10
+        max_features:
+        - sqrt
+        - log2
+        min_samples_leaf:
+          lower: 1
+          upper: 4
+        min_samples_split:
+          lower: 2
+          upper: 5
+    lightgbm:
+      model_base_hyperparameters:
+        classification_threshold: 0.5
+        n_jobs: 4
+        objective: binary
+        seed: 42
+        verbose: -1
+      model_fixed_hyperparameters:
+        min_child_samples: 20
+        n_estimators: 30
+        num_leaves: 15
+        subsample: 0.8
+      model_fixed_seed: 42
+      model_hyperparameters_pool:
+        min_child_samples:
+          lower: 10
+          upper: 20
+        n_estimators:
+          lower: 15
+          upper: 40
+        num_leaves:
+          lower: 10
+          upper: 20
+        subsample:
+          lower: 0.5
+          resolution: 10
+          upper: 1
+    logistic_regression:
+      model_base_hyperparameters:
+        classification_threshold: 0.5
+        n_jobs: 1
+        seed: 42
+        verbose: 0
+      model_fixed_hyperparameters:
+        C: 1
+        max_iter: 100
+        penalty: l2
+        solver: lbfgs
+      model_fixed_seed: 42
+      model_hyperparameters_pool:
+        C:
+          lower: 0.1
+          resolution: 10
+          upper: 1.0
+        max_iter:
+          lower: 50
+          resolution: 10
+          upper: 200
+        penalty:
+        - l2
+        - null
+        solver:
+        - lbfgs
+        - newton-cg
+        - sag
+    neural_network:
+      model_base_hyperparameters:
+        batch_size: 128
+        classification_threshold: 0.5
+        dropout: 0.4
+        early_stopping: true
+        epochs: 100
+        loss: BCELoss
+        lr: 0.001
+        verbose: true
+      model_fixed_hyperparameters:
+        activation: relu
+        hidden_layers: 3
+        neurons_per_layer: 128
+        optimizer: adam
+      model_fixed_seed: 42
+      model_hyperparameters_pool:
+        activation:
+        - relu
+        hidden_layers:
+          lower: 3
+          upper: 5
+        neurons_per_layer:
+          lower: 32
+          upper: 256
+        optimizer:
+        - adam
+  rbr:
+    device: cpu
+    ec:
+      max_distance: 1.0
+      num_samples: 100
+      rbr_params:
+        delta_plus:
+        - 0.0
+        - 0.1
+        - 0.2
+        epsilon_op: 0.0
+        epsilon_pe: 0.0
+        sigma:
+        - 0.5
+        - 1.0
+        - 1.5
+    perturb_radius:
+      synthesis:
+      - 0.1
+      - 0.2
+      - 0.3
+  roar:
+    delta_max:
+    - 0.01
+    - 0.05
+    - 0.1
+    lr:
+    - 0.01
+    - 0.05
+    - 0.1
+    norm:
+    - 1
+    - 2
+  robx:
+    fixed_hps:
+      N: 1000
+    pool_hps:
+      tau:
+      - 0.5
+      variance:
+      - 0.1
+      - 0.01
+roles:
+  evaluation: 30
+  fresh_check: 32
+  original: 1
+  search: 32
+scenarios:
+- Architecture
+- Bootstrap
+- Seed
+seeds:
+- 345
+- 346
+- 347
+- 348
+- 349
+smoke: false
+table_deltas:
+- 0.8
+- 0.9
+workers: 6
+wrapper_sha256: a7f7ac18ee8b8f3660bc3d79489da8f8748b1abe2a359abc5681bafd41e0cafc

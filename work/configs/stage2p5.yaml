@@ -1,0 +1,26 @@
+datasets: [wine_quality, fico]
+seeds: [345, 346, 347, 348, 349]
+mapping_seeds: [345]
+folds: [0, 1, 2]
+directions: [random, pc1, boundary_normal]
+families: [F0, F1, F2, F3, F4]
+translation_tau: [0.02, 0.05, 0.10, 0.20, 0.40]
+tilt_beta: [0.10, 0.25, 0.50, 1.00, 2.00]
+gaussian_epsilon: [0.0025, 0.01, 0.04, 0.16, 0.64]
+label_flip_q: [0.05, 0.10, 0.20]
+kappas: [0.25, 1, 4, 16, 64, 256]
+deltas: [0.8, 0.9]
+k_by_delta: {'0.8': 32, '0.9': 64}
+reference_count: 25
+queries: 30
+workers: 6
+bootstrap_replicates: 2000
+bootstrap_seed: 20261125
+ot_cap: 2000
+internal_train_fraction: 0.8
+validation_seed: 42
+model_epochs: 100
+model_lr: 0.001
+model_batch_size: 128
+ft_steps: [20, 100, 500, 2000]
+ft_lrs: [0.001, 0.01, 0.1]

@@ -1,0 +1,15 @@
+stage: B-W/B1
+dataset: wine_quality
+seeds: [410,411,412,413,414,415,416,417,418,419]
+folds: [0,1,2]
+queries: 30
+workers: 6
+directions: {boundary_normal: [0.0335], random: [0.1669]}
+transfer: {F2: 0.5, F3: 0.16}
+certification: [[32,0.8],[64,0.9]]
+primary: {trans: 16}
+secondary_local_boundary: {full: 1, trans: 1}
+bootstrap_pool: 100
+references: 25
+operational_control: bootstrap
+inflate: [[64,0.95],[100,0.95]]

@@ -1,0 +1,49 @@
+# Large external datasets (download locally, never commit)
+/data/lending_club/
+/data/sba/
+/data/home_credit/
+
+# Python & local environments
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
+!.env.example
+/work/deps/
+
+# Runtime artifacts, checkpoints, and caches
+*.joblib
+*.pt
+*.pth
+*.pkl
+*.partial
+*.lock
+*.log
+*.err
+*.pid
+*.ndjson
+*.json.gz
+
+# Personal drafts, third-party paper PDFs, and presentation build artifacts
+/drafts/
+/papers/
+/results/presentation/
+/work/export_*.mjs
+
+# Results: keep lightweight summaries/figures/manifests, ignore hash caches & raw pools
+/results/stage1/smoke/
+/results/stage1/*/*/
+/results/stage1p5/*/
+/results/stage2/*/
+/results/stage2p5/*/
+!/results/stage2p5/phase_b_v3_1/
+/results/stage2p5/phase_b_v3_1/*
+!/results/stage2p5/phase_b_v3_1/HELOC_B0_review/
+!/results/stage2p5/phase_b_v3_1/Wine_B0_review/
+/results/stage3/smoke/
+/results/stage3/wine_f1/*/
+!/results/stage3/wine_f1/676971fb431e52bbe14ea6cfc86dcb80cf8378c928fd9400f398f8ca789b22e0/
+/results/stage3/wine_f1/676971fb431e52bbe14ea6cfc86dcb80cf8378c928fd9400f398f8ca789b22e0/*/
+!/results/stage3/wine_f1/676971fb431e52bbe14ea6cfc86dcb80cf8378c928fd9400f398f8ca789b22e0/report/
+/results/temporal_audit/prepared_v1/

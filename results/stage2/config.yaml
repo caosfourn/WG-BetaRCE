@@ -1,0 +1,42 @@
+bootstrap_replicates: 2000
+bootstrap_seed: 20261122
+commit: f1e1b9892d3d0d055b117b88df7a2e32f296f7f2
+config_hash: 07c0f158c575c380fd0ee5c77f9121dc05ac32089c5cb1a6da934fec1f7b0b5a
+data:
+  diabetes: d765aa828a47e8d3ba2f4de925891be77803fd0e9568d7c213cdf10c8e83d0b2
+  fico: e5a914f742ad7f8472c5417902ec06b321ebc5de1d68ec13f136d62c87a7fbf3
+datasets:
+- diabetes
+- fico
+epsilon_multipliers:
+- 0.25
+- 1
+- 4
+- 16
+families:
+- NN
+- LR
+fold_seed: 345
+folds:
+- 0
+- 1
+- 2
+ft_steps:
+- 1
+- 5
+- 20
+k: 32
+pot_version: 0.9.7.post1
+queries: 30
+reference_count: 30
+seeds:
+- 345
+- 346
+- 347
+smoke: false
+sources:
+  samplers_stage2.py: 34356d368f68d1f55c83cc43d4494dc25512a6397b927a7aa87b9c251ee4b526
+  stage2.py: ad2d80e2465bed431079850f9864d3c6a7364538d83d3187b98f9c6287f54213
+subsample_cap: 2000
+subsamples: 5
+workers: 6

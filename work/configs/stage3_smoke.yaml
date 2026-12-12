@@ -1,0 +1,14 @@
+dataset: wine_quality
+fold: 0
+seed: 410
+direction: random
+tau: 0.1669
+arm: trans_16_joint
+k: 32
+alpha: 0.95
+delta: 0.8
+queries: 2
+cached_eval: 25
+full_eval: 100
+neighbors: 15
+role_streams: {guide: 23, cert: 22, eval: 8}

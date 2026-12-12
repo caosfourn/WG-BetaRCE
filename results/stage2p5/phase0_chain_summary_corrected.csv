@@ -1,0 +1,7 @@
+dataset,family,n_worlds,t1_distinct_t0_fraction_mean,t1_mean_row_multiplicity_mean,t2_distinct_t0_fraction_mean,t2_mean_row_multiplicity_mean
+diabetes,F0,0,nan,nan,nan,nan
+diabetes,F2,0,nan,nan,nan,nan
+fico,F0,0,nan,nan,nan,nan
+fico,F2,0,nan,nan,nan,nan
+wine_quality,F0,0,nan,nan,nan,nan
+wine_quality,F2,0,nan,nan,nan,nan
