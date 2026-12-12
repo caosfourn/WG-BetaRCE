@@ -1,0 +1,15 @@
+datasets: [diabetes, fico]
+families: [NN, LR]
+seeds: [345, 346, 347]
+folds: [0, 1, 2]
+fold_seed: 345
+k: 32
+reference_count: 30
+queries: 30
+epsilon_multipliers: [0.25, 1, 4, 16]
+ft_steps: [1, 5, 20]
+workers: 6
+subsamples: 5
+subsample_cap: 2000
+bootstrap_replicates: 2000
+bootstrap_seed: 20261122

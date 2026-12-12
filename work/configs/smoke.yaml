@@ -1,0 +1,7 @@
+seeds: [345]
+datasets: [diabetes]
+plot_datasets: []
+scenarios: [Seed]
+fold_indices: [0]
+queries: 2
+evaluation_models: 3

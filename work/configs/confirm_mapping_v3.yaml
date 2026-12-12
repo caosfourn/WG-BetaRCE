@@ -1,0 +1,15 @@
+# Frozen 2026-12-05 after the six-world Phase 0b medians, before confirmation.
+folds: [0, 1, 2]
+seeds: [350, 351]
+targets_pp: [3, 6, 10]
+tolerance_pp: 2
+tau:
+  wine_quality:
+    random: [0.1090, 0.1669, 0.2630]
+    boundary_normal: [0.0226, 0.0335, 0.0502]
+  fico:
+    random: [0.4471, 0.6276, 0.9863]
+    boundary_normal: [0.1059, 0.1344, 0.1846]
+f3:
+  wine_quality: [0.16]
+  fico: [2.5, 10, 40]
