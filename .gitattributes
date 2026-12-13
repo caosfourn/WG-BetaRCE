@@ -1,0 +1,4 @@
+# Stable source bytes for manifest and cache keys on Windows.
+work/src/*.py text eol=lf
+work/configs/*.yaml text eol=lf
+results/stage2p5/*.md -text

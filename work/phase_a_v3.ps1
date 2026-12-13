@@ -1,7 +1,7 @@
 param([Parameter(Mandatory=$true)][ValidateSet('main','analysis','extension','progress')][string]$Mode)
 $ErrorActionPreference='Stop'
 Set-Location (Split-Path $PSScriptRoot -Parent)
-$py='C:\Users\admin\miniconda3\envs\betarce\python.exe'
+$py=(Join-Path $env:USERPROFILE 'miniconda3\envs\betarce\python.exe')
 $envDir=Split-Path $py -Parent
 $env:Path="$envDir;$envDir\Library\bin;$envDir\Scripts;$env:Path"
 $env:OMP_NUM_THREADS='1'

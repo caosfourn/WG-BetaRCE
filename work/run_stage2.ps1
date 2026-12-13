@@ -1,4 +1,4 @@
-param([string]$Python = 'C:/Users/admin/miniconda3/envs/betarce/python.exe')
+param([string]$Python = (Join-Path $env:USERPROFILE 'miniconda3\envs\betarce\python.exe'))
 $ErrorActionPreference = 'Stop'
 $environmentDirectory = Split-Path -Parent $Python
 $env:Path = "$environmentDirectory;$environmentDirectory/Library/bin;$environmentDirectory/Scripts;$env:Path"

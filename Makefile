@@ -18,7 +18,7 @@ stage2p5:
 
 .PHONY: stage3
 stage3:
-	$(PYTHON) work/test_stage3_metrics.py
+	$(PYTHON) work/tests/test_stage3_metrics.py
 	$(PYTHON) work/src/run_stage3.py
 	$(PYTHON) work/src/stage3_smoke.py full
 	$(PYTHON) work/src/stage3_matched.py

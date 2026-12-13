@@ -19,7 +19,9 @@ import joblib
 from sklearn.model_selection import train_test_split
 from scipy.spatial.distance import cdist
 
-sys.path.insert(0,str(d.ROOT/"work/deps/stage2"))
+_deps = d.ROOT / "work/deps/stage2"
+if _deps.exists():
+    sys.path.insert(0, str(_deps))
 for backend in ("TENSORFLOW","PYTORCH","JAX","CUPY"):
     os.environ[f"POT_BACKEND_DISABLE_{backend}"]="1"
 import ot

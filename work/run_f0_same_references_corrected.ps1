@@ -1,3 +1,0 @@
-$root='D:\KLTN\WG_BetaRCE'; $lock="$root\results\stage2p5\f0_same_references_corrected.lock"; $log="$root\results\stage2p5\f0_same_references_corrected.log"
-if(Test-Path $lock){throw "Existing lock: $lock"}; New-Item -ItemType File -Path $lock|Out-Null
-try{$py='C:\Users\admin\miniconda3\envs\betarce\python.exe'; Set-Location $root; while($true){$b=(Get-ChildItem results\stage2p5\phase0 -Recurse -Filter f0_same_floor_corrected.json|Measure-Object).Count; & $py -u work\src\f0_same_references_corrected.py --limit 1 *>>$log; if($LASTEXITCODE){throw 'F0-same slice failed'}; $a=(Get-ChildItem results\stage2p5\phase0 -Recurse -Filter f0_same_floor_corrected.json|Measure-Object).Count;if($a -le $b){break}}}finally{Remove-Item $lock -ErrorAction SilentlyContinue}
