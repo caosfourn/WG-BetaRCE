@@ -1,0 +1,8 @@
+kappa: 16
+alpha: 0.95
+workers: 6
+order: [random, boundary_normal, F2, F3]
+analysis_seed: 345
+bootstrap_resamples: 5000
+f1_key: 676971fb431e52bbe14ea6cfc86dcb80cf8378c928fd9400f398f8ca789b22e0
+transfer_key: 6fef0d5d479841f96a081508d1a20e1894f0c5d1b304747d2bb8a8ab5be2347a

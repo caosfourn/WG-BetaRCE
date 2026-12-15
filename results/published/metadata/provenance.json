@@ -1,0 +1,21 @@
+{
+  "wine_ablation": "d628bbcdf17c697b66319dd0460146895f8bd69230a047886b588e30da2cbd74",
+  "wine_f1": "676971fb431e52bbe14ea6cfc86dcb80cf8378c928fd9400f398f8ca789b22e0",
+  "wine_transfer": "6fef0d5d479841f96a081508d1a20e1894f0c5d1b304747d2bb8a8ab5be2347a",
+  "sha256": {
+    "configs/stage3_ablation.yaml": "b68508a1888eb86ad2e451d1dc76bbf71a96ffa86df0a7245178f24ed271ba0e",
+    "configs/stage3_wine_f1.yaml": "f4295cd05d34c7eb8fa5e1f9bb55f5688ec6944160cb1b1ef9be79e240f73737",
+    "configs/stage3_wine_transfer.yaml": "d7bc8ff56437a27783b30843d422487f55005f41ebfc2540c0e79fb6997f339c",
+    "src/wg_betarce/_vendor/base_explainer.py": "33302845c9d7e7bad6f911429a137651360eacf1741c6d66053c82575167759e",
+    "src/wg_betarce/_vendor/growingspheres.py": "f2ac78a26fe0c59b12f95d81d20c395e0a003302a37018cedc37d2f78627237a",
+    "src/wg_betarce/_vendor/LICENSE.txt": "d07988f4be47912f75a73b44da8a9c0b602bf6c8ced69de858b848f379ecd973",
+    "src/wg_betarce/_vendor/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/published/figures/difference.png": "ae60624c7b1808010cc056b145fc0169b85c7e8821135d695d9cfb598f7a8b8b",
+    "results/published/tables/wine_ablation_paired_summary.csv": "fbb1fb77db1fd91a4cbd33499a300225504baeb2b662f7946f7fbacfd1d3e7be",
+    "results/published/tables/wine_ablation_worlds.csv": "eb054de9cf58a8da4384ddb70ef5697daf183caee727a431ed4c0721b76746e7",
+    "results/published/tables/wine_f1_paired_summary.csv": "dd2abdd36d8747abb454756c1c6dd992861ff5fade8a1dfc5131fd4ce163cafa",
+    "results/published/tables/wine_f1_worlds.csv": "e359fdc9a569c2f9deb8bc8de19373403fc322f08c4ad22a8acf23b6c061cefe",
+    "results/published/tables/wine_transfer_paired_summary.csv": "b13031dc7de1fa2ce822a1bf4b23add5278fbad14857d4d9eb6f067277d7e050",
+    "results/published/tables/wine_transfer_worlds.csv": "92385b4f2e5f1d58bfda66c8e9c24eedb94d98b277cb97a94c771f6c83b90534"
+  }
+}

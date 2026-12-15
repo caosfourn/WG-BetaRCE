@@ -1,0 +1,11 @@
+__pycache__/
+*.egg-info/
+build/
+dist/
+.venv/
+data/
+checkpoints/
+*.pt
+*.pth
+*.pkl
+*.log
